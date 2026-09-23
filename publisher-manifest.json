@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3a8d7871aaf6037f57aee690",
+  "owner": "qujuvbnxk",
+  "repo": "page-1c2f079c68835a2fab971b89",
+  "title": "华云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1c2f079c68835a2fab971b89",
+      "a": "华云",
+      "b": "2027最新官网",
+      "entity": "华云",
+      "brand": "华云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "aef63310059efbaf9671c97ffaf1bcec28915c75e0681fbaecd78f7029550a01",
+      "content": {
+        "primary_entity": "华云",
+        "keyword1": "华云",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，填写订阅地址后即可同步节点与流量配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好常用设备，从一次订阅配置开始连接。",
+          "AI_CLOSING_TITLE": "马上配置华云订阅",
+          "AI_DESCRIPTION": "，华云面向个人与团队提供海外网络加速订阅，基础版、旗舰版与团队版按月或按年付费。基础版每月 100GB 流量，支持 3 台设备，适合手机与笔记本轻度使用；旗舰版每月 300GB 流量，支持 5 台设备，并以 IPLC 专线优化游戏与原生流媒体；团队版每月 1000GB 流量，支持 20 台设备，附带 VIP 高带宽节点与企业路由定制。用户可依设备数量与流量习惯选择套餐，并按客户端文档导入订阅。",
+          "AI_FEATURES_INTRO": "围绕流量、设备与支持颗粒度，华云把套餐权益划分得比较直接。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月，年付 ¥150，100GB 流量与 3 台设备，适合单人或双设备日常浏览、查资料。",
+          "AI_FEATURE_TEXT_2": "旗舰版 ¥35/月，年付 ¥350，300GB 流量与 5 台设备，加入 IPLC 专线，游戏与流媒体体验更稳定。",
+          "AI_FEATURE_TEXT_3": "团队版 ¥85/月，年付 ¥850，1000GB 流量与 20 台设备，适合小团队共享或家庭多终端同时使用。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "主流性能",
+          "AI_FEATURE_TITLE_3": "多人共享",
+          "AI_GUIDE_INTRO": "选择套餐后，依设备安装对应客户端并导入订阅信息即可开始使用。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "华云提供按月与按年计费的海外加速订阅，基础版、旗舰版与团队版覆盖从个人到团队的流量与设备需求。结合设备数量与用量选择套餐，再按客户端文档导入订阅，就能完成日常网络连接配置。",
+          "AI_HERO_SUBTITLE": "华云海外加速订阅",
+          "AI_HIGHLIGHT_1": "基础版 100GB，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版 1000GB，20 台设备",
+          "AI_PLANS_INTRO": "华云套餐按流量与设备数量分层，可对比月付与年付价格选择适合自己的档位。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按日常设备数量与月流量，在基础版、旗舰版、团队版中选出匹配的一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐的流量额度、设备上限与计费周期，年付价格通常比月付更划算。",
+          "AI_STEP_TEXT_3": "在手机或电脑安装对应客户端，按客户端文档填入订阅地址并同步节点配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对权益",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "华云加速订阅",
+          "AI_FAQ_TITLE": "华云常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "华云不同套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "主要区别在每月流量、同时在线设备数和线路类型。基础版100GB、3台设备；旗舰版300GB、5台设备并含IPLC专线游戏优化；团队版1000GB、20台设备并支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "华云订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_2": "在对应设备上安装客户端后，按照客户端文档中的订阅导入说明操作，粘贴订阅信息并保存即可。不同客户端界面略有差异，请以实际客户端为准。",
+          "AI_FAQ_QUESTION_3": "一个华云账号能同时登录几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出限制可能导致部分设备无法连接，建议根据常用设备数量选择对应套餐。",
+          "AI_FAQ_QUESTION_4": "华云年付和月付哪个更合适？",
+          "AI_FAQ_ANSWER_4": "月付适合短期试用或临时需求，年付适合长期稳定使用。基础版年付¥150，旗舰版年付¥350，团队版年付¥850，相比月付累计可节省一定费用。",
+          "AI_FAQ_QUESTION_5": "华云旗舰版的IPLC专线适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含IPLC专线游戏加速优化，适合对延迟较敏感的游戏、实时协作等场景。同时提供全节点原生流媒体解锁与7x24优先工单支持。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "dafeiyunjc.com",
+    "host": "dafeiyunjc.com"
+  },
+  "file_hashes": {
+    "index.html": "03494204edfca752d49309ace0d17398d8f3f2936bd3a3b55e0060097f6df727",
+    "sitemap.xml": "d8840cdc9a059cd9291a7f0033843315670dc8d832dc254faa2b9e78beecb81a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "930b3e2a2865c58f43476be767b47437d0a9591873df55629f948621a70ec9f1",
+    "robots.txt": "7f887e6853737e1f26a528c35bc9b55a98d53812609b2d2a7813fa606dbe1b62",
+    "10520d9bf7b772ca784788914257e2e0.txt": "f11cef9bf2059f1767ac8ed6c2be71ea507f2a912b13cee21795354851b5487b"
+  },
+  "revision": "6dda5c7195b4da16adadf95a87d33e21bb504ba7d27d652b4d62413843ed6244"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dafeiyunjc.com/sitemap.xml
